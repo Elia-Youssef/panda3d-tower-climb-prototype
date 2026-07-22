@@ -1,0 +1,4 @@
+# QA artifacts (regenerate with capture.py); not part of the deliverable.
+*.png
+__pycache__/
+*.pyc
